@@ -302,10 +302,10 @@ v0.5.5 Ω WEBSITE UPDATE — 2026-10-03
 - Archived v0.4.0 Φ into Patch History.
 
 
-v0.7.0 WEBSITE RELEASE PREPARATION
+v0.7.0 WEBSITE RELEASE — 2026-12-26
 ---------------------------------
 First Day on the Job — dedicated tutorial update.
-This is a release-ready branch, NOT a currently published build.
+Standalone 0.7.0 distribution activated on 2026-12-26; director confirmed launcher update and successful launch before website publication.
 - Updated hero, status, homepage, build card, roadmap and patch notes.
 - Preserved the full v0.6.0 notes; recorded v0.6.5 maintenance build using
   the previous stable manifest (2026-11-19).
@@ -320,8 +320,7 @@ RELEASE GATE
 2. Upload PEHR_0.7.0.zip to the existing downloads.grandmishap.com R2 bucket.
 3. Verify the public ZIP's size and SHA-256, then update the stable manifest in
    ParanormalEstates-Releases. Test both a fresh install and 0.6.5 upgrade.
-4. Replace the #release-date label in haunted-heists.html with the actual
-   release date. Do not invent a date ahead of the release.
+4. Record the actual release date in the #release-date label (completed).
 5. Publish this website branch only when the live manifest serves v0.7.0 and
    the launcher can install and launch it. Verify the deployed website, links,
    version labels, roadmap and patch history.

@@ -300,3 +300,30 @@ v0.5.5 Ω WEBSITE UPDATE — 2026-10-03
 - NOTE: launcher executable is ~156 MB and exceeds GitHub's normal 100 MB repository file limit.
   Host it as a GitHub Release asset, then replace the current Releases-page launcher href with the direct asset URL.
 - Archived v0.4.0 Φ into Patch History.
+
+
+v0.7.0 WEBSITE RELEASE PREPARATION
+---------------------------------
+First Day on the Job — dedicated tutorial update.
+This is a release-ready branch, NOT a currently published build.
+- Updated hero, status, homepage, build card, roadmap and patch notes.
+- Preserved the full v0.6.0 notes; recorded v0.6.5 maintenance build using
+  the previous stable manifest (2026-11-19).
+- v0.8.0 thief and ghost classes are planned, not announced as implemented.
+- Keep the current launcher URL; the launcher reads the public release manifest.
+- The Steam store URL is not enabled here while its public availability is
+  unconfirmed. If public, review adding it as a second platform CTA:
+  https://store.steampowered.com/app/5939730/Paranormal_Estates_Haunted_Robberies/
+
+RELEASE GATE
+1. Verify the approved standalone Shipping build and its Unreal ProjectVersion.
+2. Upload PEHR_0.7.0.zip to the existing downloads.grandmishap.com R2 bucket.
+3. Verify the public ZIP's size and SHA-256, then update the stable manifest in
+   ParanormalEstates-Releases. Test both a fresh install and 0.6.5 upgrade.
+4. Replace the #release-date label in haunted-heists.html with the actual
+   release date. Do not invent a date ahead of the release.
+5. Publish this website branch only when the live manifest serves v0.7.0 and
+   the launcher can install and launch it. Verify the deployed website, links,
+   version labels, roadmap and patch history.
+6. If the update fails, leave or restore the previous stable manifest, website
+   version and package; keep PEHR_0.6.5.zip accessible for recovery.
